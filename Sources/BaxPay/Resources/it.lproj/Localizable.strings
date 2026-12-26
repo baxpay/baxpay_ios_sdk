@@ -1,0 +1,22 @@
+/* Copied from BaxPay's payment page. Do not change it here. */
+"amount" = "Importo";
+"requested_by" = "Richiesto da";
+"secured_by" = "Pagamenti protetti da BaxPay";
+"card" = "Carta";
+"pay" = "Paga %@";
+"loading" = "Preparazione del pagamento sicuro…";
+"close" = "Chiudi";
+"test_title" = "Carte di test";
+"test_card_required" = "Questa è una pagina di test: usi una carta di test. Nessuna carta reale viene addebitata.";
+"bank_title" = "3D Secure (test)";
+"bank_body" = "In modalità live, la banca della carta chiederebbe ora al pagatore di confermare. Scegli come termina questa autenticazione di test.";
+"bank_approve" = "Completa l'autenticazione";
+"bank_refuse" = "Fai fallire l'autenticazione";
+"payment_failed" = "Non è stato possibile completare il pagamento. Riprova.";
+"authentication_failed" = "L’autenticazione della carta (3D Secure) non è riuscita. Riprovi, oppure usi un’altra carta.";
+"card_declined" = "La sua carta è stata rifiutata. Usi un’altra carta, oppure un altro metodo di pagamento.";
+"insufficient_funds" = "La sua carta non ha fondi sufficienti. Usi un’altra carta, oppure un altro metodo di pagamento.";
+"incorrect_cvc" = "Il codice di sicurezza della carta è errato. Lo controlli e riprovi.";
+"expired_card" = "Questa carta è scaduta.";
+"too_many_tries" = "Troppi tentativi di pagamento. Attenda e riprovi.";
+"link_closed" = "Questo link non può più essere pagato. Contatti il venditore se deve ancora pagare.";

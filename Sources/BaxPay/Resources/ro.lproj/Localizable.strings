@@ -1,0 +1,22 @@
+/* Copied from BaxPay's payment page. Do not change it here. */
+"amount" = "Sumă";
+"requested_by" = "Solicitat de";
+"secured_by" = "Plăți securizate de BaxPay";
+"card" = "Card";
+"pay" = "Plătește %@";
+"loading" = "Se pregătește plata securizată…";
+"close" = "Închideți";
+"test_title" = "Carduri de test";
+"test_card_required" = "Aceasta este o pagină de test: folosiți un card de test. Niciun card real nu este debitat.";
+"bank_title" = "3D Secure (test)";
+"bank_body" = "În modul live, banca cardului i-ar cere acum plătitorului să confirme. Alegeți cum se încheie această autentificare de test.";
+"bank_approve" = "Finalizați autentificarea";
+"bank_refuse" = "Faceți autentificarea să eșueze";
+"payment_failed" = "Plata nu a putut fi finalizată. Încercați din nou.";
+"authentication_failed" = "Autentificarea cardului (3D Secure) a eșuat. Încercați din nou sau folosiți alt card.";
+"card_declined" = "Cardul dvs. a fost refuzat. Folosiți alt card sau altă metodă de plată.";
+"insufficient_funds" = "Cardul dvs. nu are fonduri suficiente. Folosiți alt card sau altă metodă de plată.";
+"incorrect_cvc" = "Codul de securitate al cardului este incorect. Verificați-l și încercați din nou.";
+"expired_card" = "Acest card a expirat.";
+"too_many_tries" = "Prea multe încercări de plată. Vă rugăm să așteptați și să încercați din nou.";
+"link_closed" = "Acest link nu mai poate fi plătit. Contactați vânzătorul dacă mai trebuie să plătiți.";

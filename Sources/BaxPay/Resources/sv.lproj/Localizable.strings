@@ -1,0 +1,22 @@
+/* Copied from BaxPay's payment page. Do not change it here. */
+"amount" = "Belopp";
+"requested_by" = "Begärd av";
+"secured_by" = "Betalningar skyddas av BaxPay";
+"card" = "Kort";
+"pay" = "Betala %@";
+"loading" = "Förbereder säker betalning…";
+"close" = "Stäng";
+"test_title" = "Testkort";
+"test_card_required" = "Det här är en testsida: använd ett testkort. Inget riktigt kort debiteras.";
+"bank_title" = "3D Secure (test)";
+"bank_body" = "I liveläge skulle kortets bank nu be betalaren att bekräfta. Välj hur den här testautentiseringen slutar.";
+"bank_approve" = "Slutför autentiseringen";
+"bank_refuse" = "Låt autentiseringen misslyckas";
+"payment_failed" = "Betalningen kunde inte genomföras. Försök igen.";
+"authentication_failed" = "Autentiseringen av kortet (3D Secure) misslyckades. Försök igen eller använd ett annat kort.";
+"card_declined" = "Ditt kort nekades. Använd ett annat kort eller ett annat betalningssätt.";
+"insufficient_funds" = "Ditt kort har otillräckligt saldo. Använd ett annat kort eller ett annat betalningssätt.";
+"incorrect_cvc" = "Kortets säkerhetskod är felaktig. Kontrollera den och försök igen.";
+"expired_card" = "Det här kortet har gått ut.";
+"too_many_tries" = "För många betalningsförsök. Vänta en stund och försök igen.";
+"link_closed" = "Den här länken kan inte längre betalas. Kontakta säljaren om du fortfarande behöver betala.";

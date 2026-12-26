@@ -1,0 +1,22 @@
+/* Copied from BaxPay's payment page. Do not change it here. */
+"amount" = "Bedrag";
+"requested_by" = "Aangevraagd door";
+"secured_by" = "Betalingen beveiligd door BaxPay";
+"card" = "Kaart";
+"pay" = "%@ betalen";
+"loading" = "Veilige betaling voorbereiden…";
+"close" = "Sluiten";
+"test_title" = "Testkaarten";
+"test_card_required" = "Dit is een testpagina: gebruik een testkaart. Er wordt geen echte kaart belast.";
+"bank_title" = "3D Secure (test)";
+"bank_body" = "In live-modus zou de bank van de kaart de betaler nu om bevestiging vragen. Kies hoe deze testauthenticatie afloopt.";
+"bank_approve" = "Authenticatie voltooien";
+"bank_refuse" = "Authenticatie laten mislukken";
+"payment_failed" = "De betaling kon niet worden voltooid. Probeer het opnieuw.";
+"authentication_failed" = "De authenticatie van de kaart (3D Secure) is mislukt. Probeer het opnieuw of gebruik een andere kaart.";
+"card_declined" = "Uw kaart is geweigerd. Gebruik een andere kaart of een andere betaalmethode.";
+"insufficient_funds" = "Er staat onvoldoende saldo op uw kaart. Gebruik een andere kaart of een andere betaalmethode.";
+"incorrect_cvc" = "De beveiligingscode van de kaart is onjuist. Controleer de code en probeer het opnieuw.";
+"expired_card" = "Deze kaart is verlopen.";
+"too_many_tries" = "Te veel betaalpogingen. Wacht even en probeer het opnieuw.";
+"link_closed" = "Deze link kan niet meer worden betaald. Neem contact op met de verkoper als u nog moet betalen.";
